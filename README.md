@@ -1,6 +1,6 @@
 # HDFactures — Factures PDF pour PrestaShop
 
-**HDFactures** permet au commerçant de choisir ce qui apparaît sur les factures PDF de sa boutique. Il réunit dans un seul module la présentation des prix, les identifiants professionnels du client, le message laissé à la commande et un bandeau en bas de facture. La version 1.1.0 ajoute la gestion des mentions d’exonération de TVA facture par facture.
+**HDFactures** permet au commerçant de choisir ce qui apparaît sur les factures PDF de sa boutique. Il réunit dans un seul module la présentation des prix, les identifiants professionnels du client, le message laissé à la commande et un bandeau en bas de facture. Il permet aussi d’ajouter une mention d’exonération de TVA à une facture précise.
 
 Le module agit sur le PDF généré par PrestaShop. Les prix de vente, les taxes calculées, les montants de la commande et le paiement restent inchangés.
 
@@ -47,9 +47,7 @@ Le commerçant valide le régime fiscal. Le module contrôle la correspondance e
 **Prérequis** · PrestaShop 9.2.0 ou supérieur, surcharges activées et extension PHP GD pour l’import d’images.
 
 1. Si tu utilises les modules autonomes `invoicepresentation`, `invoicecustomercomment` ou `om_invoicebanner`, conserve tes réglages et ton image, puis désinstalle ces modules avant d’installer HDFactures.
-2. Télécharge [le ZIP installable de la version 1.1.0](https://github.com/gringo1er-rgb/hdfactures/releases/download/v1.1.0/hdfactures-1.1.0.zip) ou consulte [les versions disponibles](https://github.com/gringo1er-rgb/hdfactures/releases).
+2. Ouvre [la dernière version publiée](https://github.com/gringo1er-rgb/hdfactures/releases/latest) et télécharge le ZIP installable dans **Assets** ou consulte [les versions disponibles](https://github.com/gringo1er-rgb/hdfactures/releases).
 3. Dans le gestionnaire de modules, choisis **Installer un module** et sélectionne le ZIP. Ouvre ensuite la configuration de **Factures PDF**.
 4. Enregistre les options souhaitées. Pour le bandeau, clique sur **Choisir une image**, vérifie le nom du fichier et clique sur **Importer le bandeau**. Utilise de préférence une image horizontale au format JPEG ou PNG, de 5 Mo et 6 mégapixels maximum.
 5. Génère une facture depuis une commande pour contrôler le résultat. Les PDF déjà téléchargés ou envoyés conservent leur contenu d’origine.
-
-**Auteur** · Hervé D
