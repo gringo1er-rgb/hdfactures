@@ -4,6 +4,12 @@
 
 Le module agit sur le PDF généré par PrestaShop. Les prix de vente, les taxes calculées, les montants de la commande et le paiement restent inchangés.
 
+## Aperçu de la configuration
+
+![Réglages des factures PDF, du bandeau et des mentions d’exonération](docs/configuration.png)
+
+*Capture de démonstration avec des données fictives.*
+
 ## Que peut-on afficher sur la facture ?
 
 Dans le back-office, ouvre **Modules → Gestionnaire de modules → Factures PDF → Configurer**. Les réglages suivants sont indépendants.
